@@ -306,7 +306,25 @@ dialog.lightbox::backdrop{background:rgba(59,31,43,.92)}
 
 /* ============ Footer ============ */
 footer{background:var(--plum);color:var(--cream);padding:3.5rem 0 2.5rem;text-align:center}
-footer .sticky .btn{width:100%;max-width:480px;margin:0 auto;display:flex}
+.foot-grid{display:grid;gap:1.75rem;margin:2rem 0}
+.foot-grid h3{font-size:1.2rem;color:var(--blush);margin-bottom:.4rem}
+.foot-grid p{margin:0}
+.foot-grid p a{color:var(--blush);font-weight:700}
+.socials{display:flex;flex-direction:column;gap:.5rem;align-items:center}
+.socials a{color:var(--cream);font-weight:700;text-decoration:none;padding:.35rem .25rem}
+.socials a:hover{color:var(--blush);text-decoration:underline}
+footer [data-placeholder]{outline-color:var(--blush)}
+footer .ph{background:rgba(247,198,217,.18)}
+.fine{font-size:.8rem;opacity:.8;max-width:46ch;margin:2rem auto 0}
+@media (min-width:800px){.foot-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* ============ Sticky Book ============ */
+.sticky{
+  position:fixed;left:0;right:0;bottom:0;z-index:90;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom));
+  background:linear-gradient(to top, rgba(251,239,213,.98) 60%, rgba(251,239,213,0));
+  transition:transform .25s ease, opacity .25s ease;
+}
+.sticky .btn{width:100%;max-width:480px;margin:0 auto;display:flex}
 .sticky.is-hidden{transform:translateY(110%);opacity:0;pointer-events:none}
 
 /* desktop top bar */
