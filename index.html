@@ -15,8 +15,8 @@
 <meta property="og:title" content="Ice My Pearls · Tooth Gems & Grills in Las Vegas 💎">
 <meta property="og:description" content="Non-invasive, no-drill tooth gems and custom grills. Book your spot in Las Vegas.">
 <meta property="og:url" content="[SITE_URL]">
-<!-- PLACEHOLDER: 1200x630 JPG/PNG of a gem close-up with logo -->
-<meta property="og:image" content="[OG_IMAGE_URL]">
+<!-- Make this absolute once live, e.g. [SITE_URL]assets/og-image.jpg -->
+<meta property="og:image" content="assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +31,7 @@
   "name": "Ice My Pearls",
   "description": "Non-invasive tooth gems and custom grills in Las Vegas.",
   "url": "[SITE_URL]",
-  "image": "[OG_IMAGE_URL]",
+  "image": "assets/og-image.jpg",
   "telephone": "[PHONE]",
   "priceRange": "$$",
   "address": {
@@ -175,6 +175,9 @@ section{padding:4.5rem 0;position:relative}
 .logo small{display:block;margin-top:.6rem;font-size:.7rem;font-weight:700;letter-spacing:.1em;color:var(--pink-ink)}
 .hero h1{font-size:clamp(2.25rem,10vw,4rem);margin:0 auto .6rem;max-width:12ch}
 .hero__sub{font-size:1.15rem;max-width:30ch;margin:0 auto 1.75rem;color:var(--plum-soft);font-weight:500}
+.hero__photo{margin:0 auto 2rem;width:min(78%,340px);background:#fff8ea;padding:10px 10px 6px;border:2.5px solid var(--plum);border-radius:20px;box-shadow:6px 6px 0 var(--mint);transform:rotate(-3deg)}
+.hero__photo img{border-radius:12px;width:100%}
+.hero__photo figcaption{font-family:var(--display);font-size:1rem;padding:.35rem 0 .1rem}
 .hero__ctas{display:flex;flex-direction:column;gap:.9rem;align-items:center}
 .hero__ctas .btn{width:min(100%,320px)}
 .hero__rating{margin-top:1.5rem;font-size:.85rem;font-weight:700;text-wrap:balance}
@@ -209,6 +212,7 @@ section{padding:4.5rem 0;position:relative}
 .card h3{margin:0}
 .price{flex:none;text-align:right;font-weight:800;font-size:.8rem;line-height:1.2}
 .price b{display:block;font-size:1.35rem;font-family:var(--body)}
+.card__thumb{margin:-.2rem 0 1rem;border-radius:16px;border:2px solid var(--plum);aspect-ratio:16/10;object-fit:cover;width:100%}
 .card p{color:var(--plum-soft);margin-bottom:.9rem}
 .card ul{margin:0 0 1.1rem;padding-left:1.1rem;color:var(--plum-soft);font-size:.97rem}
 .card ul li::marker{content:"✦  ";color:var(--pink)}
@@ -224,6 +228,7 @@ section{padding:4.5rem 0;position:relative}
 /* ============ Gallery ============ */
 .gallery{background:var(--blush)}
 .filters{display:flex;justify-content:center;gap:.5rem;margin-bottom:1.5rem;flex-wrap:wrap}
+.filters[hidden]{display:none}
 .chip{
   min-height:44px;padding:.5rem 1.1rem;border-radius:999px;border:2px solid var(--plum);background:var(--cream);
   font:700 .95rem var(--body);color:var(--plum);cursor:pointer;
@@ -377,6 +382,10 @@ footer .ph{background:rgba(247,198,217,.18)}
 
     <h1>Get Your Smile Iced 💎</h1>
     <p class="hero__sub">Non-invasive, 100% safe tooth gems (and custom grills) in Las Vegas.</p>
+    <figure class="hero__photo">
+      <img src="assets/gallery/angel-cluster.webp" width="800" height="670" alt="Angel cluster tooth gem set by Ice My Pearls" fetchpriority="high" decoding="async">
+      <figcaption>Angel cluster set ✦</figcaption>
+    </figure>
     <div class="hero__ctas">
       <a class="btn" href="#book">Book Now</a>
       <a class="btn btn--ghost" href="#gallery">View the Gallery</a>
@@ -443,9 +452,10 @@ footer .ph{background:rgba(247,198,217,.18)}
           <div><span class="tag">Made to fit</span><h3>Custom Grills</h3></div>
           <div class="price">from<b class="ph" data-placeholder>[PRICE]</b></div>
         </div>
+        <img class="card__thumb" src="assets/gallery/gold-grill.webp" width="800" height="703" loading="lazy" decoding="async" alt="9kt solid gold grill">
         <p>Molded to your teeth for a snug, comfy fit. Pick your metal, your teeth and your level of ice.</p>
         <ul>
-          <li>Metals: <span class="ph">[METAL OPTIONS e.g. gold / silver]</span></li>
+          <li>9kt solid gold or silver <span class="ph">[+ other metals?]</span></li>
           <li>Plain, cut or iced-out finishes</li>
           <li>Ready in <span class="ph">[TURNAROUND]</span></li>
         </ul>
@@ -457,6 +467,7 @@ footer .ph{background:rgba(247,198,217,.18)}
           <div><span class="tag tag--pink">Starter</span><h3>Single Caps &amp; Add-ons</h3></div>
           <div class="price">from<b class="ph" data-placeholder>[PRICE]</b></div>
         </div>
+        <img class="card__thumb" src="assets/gallery/silver-heart-grill.webp" width="800" height="717" loading="lazy" decoding="async" alt="Silver grill with heart cutout">
         <p>Not ready for a full set? Start with one or two caps, or add gems and details to a grill.</p>
         <ul><li>Single or double caps</li><li>Gem setting on grills · <span class="ph">[PRICE]</span></li></ul>
         <a class="btn btn--sm" href="#book">Book this</a>
@@ -482,25 +493,22 @@ footer .ph{background:rgba(247,198,217,.18)}
     <h2 id="gallery-h">The Gallery</h2>
     <p class="lede">Real clients, real sparkle. Tap any photo to see it up close.</p>
 
-    <div class="filters" role="group" aria-label="Filter photos">
+    <div class="filters" id="filters" role="group" aria-label="Filter photos">
       <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
       <button class="chip" type="button" data-filter="gem" aria-pressed="false">Gems</button>
       <button class="chip" type="button" data-filter="grill" aria-pressed="false">Grills</button>
     </div>
 
-    <!-- PLACEHOLDER PHOTOS: replace each src with a real close-up (WebP/JPG ~800px wide),
-         keep width/height matching the real image ratio, and write a specific alt. -->
+    <!-- Add photos: copy a <button>, set data-kind="gem" or "grill", 800px-wide WebP, real width/height + alt. -->
     <div class="masonry" id="masonry">
-      <button type="button" data-kind="gem"><img src="assets/gallery/photo-1.svg" width="400" height="560" loading="lazy" decoding="async" alt="Single crystal tooth gem on front tooth (placeholder)"></button>
-      <button type="button" data-kind="grill"><img src="assets/gallery/photo-2.svg" width="400" height="420" loading="lazy" decoding="async" alt="Custom gold grill on bottom teeth (placeholder)"></button>
-      <button type="button" data-kind="gem"><img src="assets/gallery/photo-3.svg" width="400" height="480" loading="lazy" decoding="async" alt="Three-gem set on canine teeth (placeholder)"></button>
-      <button type="button" data-kind="gem"><img src="assets/gallery/photo-4.svg" width="400" height="620" loading="lazy" decoding="async" alt="Custom butterfly gem design (placeholder)"></button>
-      <button type="button" data-kind="grill"><img src="assets/gallery/photo-5.svg" width="400" height="520" loading="lazy" decoding="async" alt="Iced-out grill close-up (placeholder)"></button>
-      <button type="button" data-kind="gem"><img src="assets/gallery/photo-6.svg" width="400" height="400" loading="lazy" decoding="async" alt="Gold heart charm on tooth (placeholder)"></button>
-      <button type="button" data-kind="grill"><img src="assets/gallery/photo-7.svg" width="400" height="600" loading="lazy" decoding="async" alt="Single gold cap on canine (placeholder)"></button>
-      <button type="button" data-kind="gem"><img src="assets/gallery/photo-8.svg" width="400" height="460" loading="lazy" decoding="async" alt="Pink and clear gem smile line (placeholder)"></button>
-      <button type="button" data-kind="gem"><img src="assets/gallery/photo-9.svg" width="400" height="540" loading="lazy" decoding="async" alt="Gem cluster design (placeholder)"></button>
-      <button type="button" data-kind="grill"><img src="assets/gallery/photo-10.svg" width="400" height="440" loading="lazy" decoding="async" alt="Silver grill with gem setting (placeholder)"></button>
+      <button type="button" data-kind="gem"><img src="assets/gallery/angel-cluster.webp" width="800" height="670" loading="lazy" decoding="async" alt="Angel cluster set: pink hearts, stars and crystal clusters"></button>
+      <button type="button" data-kind="gem"><img src="assets/gallery/gold-star.webp" width="800" height="619" loading="lazy" decoding="async" alt="Gold star outline charm with crystal and color gems"></button>
+      <button type="button" data-kind="grill"><img src="assets/gallery/gold-grill.webp" width="800" height="703" loading="lazy" decoding="async" alt="9kt solid gold open-face and solid cap grill"></button>
+      <button type="button" data-kind="gem"><img src="assets/gallery/gold-spider.webp" width="800" height="454" loading="lazy" decoding="async" alt="18k gold spider charm on front tooth"></button>
+      <button type="button" data-kind="grill"><img src="assets/gallery/silver-heart-grill.webp" width="800" height="717" loading="lazy" decoding="async" alt="Custom silver grill with heart cutout"></button>
+      <button type="button" data-kind="gem"><img src="assets/gallery/gold-pink.webp" width="800" height="832" loading="lazy" decoding="async" alt="Pink crystal outline with a gold star charm"></button>
+      <button type="button" data-kind="gem"><img src="assets/gallery/zipper-kitty.webp" width="800" height="583" loading="lazy" decoding="async" alt="Crystal zipper lines and a Hello Kitty charm"></button>
+      <button type="button" data-kind="gem"><img src="assets/gallery/silver-outline.webp" width="800" height="913" loading="lazy" decoding="async" alt="Silver outline tooth gem with a grill effect"></button>
     </div>
 
     <div class="gallery__cta">
@@ -684,6 +692,7 @@ footer .ph{background:rgba(247,198,217,.18)}
 
   // gallery filters
   const tiles = [...document.querySelectorAll('#masonry button')];
+  if (tiles.filter(t => t.dataset.kind === 'grill').length < 2) document.getElementById('filters').hidden = true;
   document.querySelectorAll('.chip').forEach(chip => chip.addEventListener('click', () => {
     document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c === chip));
     const f = chip.dataset.filter;
