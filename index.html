@@ -183,18 +183,20 @@ section{padding:4.5rem 0;position:relative}
 .wave{display:block;width:100%;height:36px;margin-top:-1px}
 
 /* ============ Trust strip ============ */
-.trust{padding:0;background:var(--plum);color:var(--cream)}
-.trust ul{
-  list-style:none;margin:0;padding:1rem 1.25rem;display:flex;gap:.6rem;overflow-x:auto;scroll-snap-type:x mandatory;
-  scrollbar-width:none;-webkit-overflow-scrolling:touch;
-}
-.trust ul::-webkit-scrollbar{display:none}
+.trust{padding:0;background:var(--plum);color:var(--cream);overflow:hidden;position:relative}
+.trust::before,.trust::after{content:"";position:absolute;top:0;bottom:0;width:36px;z-index:1;pointer-events:none}
+.trust::before{left:0;background:linear-gradient(90deg,var(--plum),rgba(59,31,43,0))}
+.trust::after{right:0;background:linear-gradient(270deg,var(--plum),rgba(59,31,43,0))}
+.trust__track{display:flex;width:max-content;animation:ticker 28s linear infinite}
+.trust:hover .trust__track{animation-play-state:paused}
+.trust ul{list-style:none;margin:0;padding:1rem .3rem;display:flex;gap:.6rem;flex:none}
 .trust li{
-  flex:0 0 auto;scroll-snap-align:start;display:flex;align-items:center;gap:.4rem;
+  flex:0 0 auto;display:flex;align-items:center;gap:.4rem;
   padding:.5rem .95rem;border-radius:999px;border:1.5px solid rgba(251,239,213,.4);font-weight:700;font-size:.95rem;white-space:nowrap;
 }
 .trust li span{color:var(--mint)}
-@media (min-width:900px){.trust ul{justify-content:center}}
+@keyframes ticker{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.trust__track{width:auto;overflow-x:auto}.trust ul[aria-hidden]{display:none}}
 
 /* ============ Cards / services ============ */
 .group-title{display:flex;align-items:center;gap:.75rem;margin:2.5rem 0 1.1rem;font-family:var(--display);font-size:1.6rem}
@@ -390,14 +392,24 @@ footer .ph{background:rgba(247,198,217,.18)}
 
 <!-- ============ 2. TRUST STRIP ============ -->
 <section class="trust" aria-label="Why Ice My Pearls">
-  <ul>
-    <li><span aria-hidden="true">✦</span> Non-invasive</li>
-    <li><span aria-hidden="true">✦</span> 100% safe</li>
-    <li><span aria-hidden="true">✦</span> No drilling</li>
-    <li><span aria-hidden="true">✦</span> Removable</li>
-    <li><span aria-hidden="true">✦</span> 30-day guarantee</li>
-    <li><span aria-hidden="true">✦</span> 8.6K+ on Instagram</li>
-  </ul>
+  <div class="trust__track">
+    <ul>
+      <li><span aria-hidden="true">✦</span> Non-invasive</li>
+      <li><span aria-hidden="true">✦</span> 100% safe</li>
+      <li><span aria-hidden="true">✦</span> No drilling</li>
+      <li><span aria-hidden="true">✦</span> Removable</li>
+      <li><span aria-hidden="true">✦</span> 30-day guarantee</li>
+      <li><span aria-hidden="true">✦</span> 8.6K+ on Instagram</li>
+    </ul>
+    <ul aria-hidden="true">
+      <li><span aria-hidden="true">✦</span> Non-invasive</li>
+      <li><span aria-hidden="true">✦</span> 100% safe</li>
+      <li><span aria-hidden="true">✦</span> No drilling</li>
+      <li><span aria-hidden="true">✦</span> Removable</li>
+      <li><span aria-hidden="true">✦</span> 30-day guarantee</li>
+      <li><span aria-hidden="true">✦</span> 8.6K+ on Instagram</li>
+    </ul>
+  </div>
 </section>
 
 <!-- ============ 3. SERVICES ============ -->
