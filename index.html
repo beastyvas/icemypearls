@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tooth Gems Las Vegas | Ice My Pearls</title>
+<meta name="description" content="Non-invasive tooth gems and custom grills in Las Vegas. No drilling, enamel-safe and removable. Book your appointment with Ice My Pearls (@icemypearls).">
+<meta name="theme-color" content="#F7C6D9">
+<!-- PLACEHOLDER: replace [SITE_URL] with the live domain, e.g. https://icemypearls.com/ -->
+<link rel="canonical" href="[SITE_URL]">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+<!-- Social preview (Instagram DMs, iMessage, etc.) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ice My Pearls · Tooth Gems & Grills in Las Vegas 💎">
+<meta property="og:description" content="Non-invasive, no-drill tooth gems and custom grills. Book your spot in Las Vegas.">
+<meta property="og:url" content="[SITE_URL]">
+<!-- PLACEHOLDER: 1200x630 JPG/PNG of a gem close-up with logo -->
+<meta property="og:image" content="[OG_IMAGE_URL]">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Shrikhand&display=swap" rel="stylesheet">
+
+<!-- LocalBusiness schema. PLACEHOLDER values in [BRACKETS]. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Ice My Pearls",
+  "description": "Non-invasive tooth gems and custom grills in Las Vegas.",
+  "url": "[SITE_URL]",
+  "image": "[OG_IMAGE_URL]",
+  "telephone": "[PHONE]",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[STREET_ADDRESS]",
+    "addressLocality": "Las Vegas",
+    "addressRegion": "NV",
+    "postalCode": "[ZIP]",
+    "addressCountry": "US"
+  },
+  "areaServed": "Las Vegas, NV",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "[OPENS e.g. 10:00]", "closes": "[CLOSES e.g. 19:00]" }
+  ],
+  "knowsAbout": ["Tooth gems", "Custom grills", "Swarovski tooth gems", "18k gold tooth charms"],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Single tooth gem" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Multi-gem set" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom tooth gem design" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom grills" } }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/icemypearls/",
+    "https://www.instagram.com/whitenmypearls/",
+    "https://www.instagram.com/iced4life/"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Does it hurt?", "acceptedAnswer": { "@type": "Answer", "text": "Nope. Gems are bonded to the surface of your tooth with no drilling and no needles. It feels like a quick polish." } },
+    { "@type": "Question", "name": "How long do tooth gems last?", "acceptedAnswer": { "@type": "Answer", "text": "Typically 6 to 24 months depending on placement, gem type and aftercare." } },
+    { "@type": "Question", "name": "Is it safe for my enamel?", "acceptedAnswer": { "@type": "Answer", "text": "Gems are applied with an enamel-safe bonding process that sits on top of the tooth. Nothing is drilled or filed." } },
+    { "@type": "Question", "name": "Can I eat normally?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Wait a short time after your appointment, then eat as usual. Go easy on very hard or sticky foods on the gem." } },
+    { "@type": "Question", "name": "How do I remove a tooth gem?", "acceptedAnswer": { "@type": "Answer", "text": "Book a removal and it is gently popped off and polished. Please do not pick it off yourself." } },
+    { "@type": "Question", "name": "How do grills get fitted?", "acceptedAnswer": { "@type": "Answer", "text": "A quick, comfortable mold is taken of your teeth, then your grill is custom made to fit." } }
+  ]
+}
+</script>
+
+<style>
+/* ============ Tokens ============ */
+:root{
+  --blush:#F7C6D9;
+  --pink:#E85A9B;          /* accent: fills, borders, shadows */
+  --pink-ink:#A8296A;      /* pink for small text on cream (AA 5:1+) */
+  --cream:#FBEFD5;
+  --mint:#BFE3C8;
+  --plum:#3B1F2B;
+  --plum-soft:#5C3A48;
+  --radius:24px;
+  --display:"Shrikhand", "Cooper Black", Georgia, serif;
+  --body:"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --sticky-h:76px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{
+  margin:0;font-family:var(--body);color:var(--plum);background:var(--cream);
+  font-size:1.0625rem;line-height:1.55;
+  padding-bottom:calc(var(--sticky-h) + env(safe-area-inset-bottom));
+  overflow-x:hidden;
+}
+/* gentle grain */
+body::after{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.10;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .23 0 0 0 0 .12 0 0 0 0 .17 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;margin:0 0 .5em;letter-spacing:.01em}
+h2{font-size:clamp(2rem,8vw,3rem);text-align:center}
+h3{font-size:1.45rem}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.5rem, 1080px);margin-inline:auto}
+section{padding:4.5rem 0;position:relative}
+.eyebrow{display:block;text-align:center;font-weight:800;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--pink-ink);margin-bottom:.4rem}
+.lede{text-align:center;max-width:34ch;margin:0 auto 2.25rem;color:var(--plum-soft)}
+
+.skip{position:absolute;left:-999px;top:0;background:var(--plum);color:var(--cream);padding:.75rem 1rem;z-index:200;border-radius:0 0 12px 0}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px;border-radius:8px}
+
+/* Placeholders: obvious so nothing ships unfinished */
+[data-placeholder]{outline:2px dashed var(--pink);outline-offset:2px;border-radius:6px}
+.ph{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.85em;background:rgba(232,90,155,.12);padding:.05em .35em;border-radius:6px;overflow-wrap:anywhere}
+
+/* ============ Buttons ============ */
+.btn{
+  --bg:var(--pink);--fg:var(--plum);--sh:var(--plum);
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  min-height:56px;padding:.9rem 1.6rem;border-radius:999px;border:2.5px solid var(--plum);
+  background:var(--bg);color:var(--fg);text-decoration:none;
+  font-family:var(--body);font-weight:800;font-size:1.2rem;letter-spacing:.01em;
+  box-shadow:4px 4px 0 var(--sh);transition:transform .15s ease, box-shadow .15s ease;cursor:pointer;
+}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--sh)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--sh)}
+.btn--ghost{--bg:var(--cream);font-size:1.05rem}
+.btn--mint{--bg:var(--mint)}
+.btn--plum{--bg:var(--plum);--fg:var(--cream);--sh:var(--pink)}
+.btn--sm{min-height:46px;padding:.6rem 1.15rem;font-size:1rem}
+.btn--block{width:100%}
+
+/* ============ Sparkles ============ */
+.sparkle{
+  position:absolute;width:var(--s,18px);aspect-ratio:1;background:var(--c,var(--cream));
+  clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);
+  animation:twinkle var(--d,2.8s) ease-in-out var(--delay,0s) infinite;pointer-events:none;
+}
+@keyframes twinkle{0%,100%{transform:scale(.3) rotate(0);opacity:.2}50%{transform:scale(1) rotate(45deg);opacity:1}}
+
+/* ============ Hero ============ */
+.hero{
+  padding:2.5rem 0 3.5rem;text-align:center;overflow:hidden;
+  background:
+    radial-gradient(120% 60% at 50% 0%, #fbd7e5 0%, transparent 60%),
+    repeating-radial-gradient(circle at 50% 115%, var(--blush) 0 34px, #f9d3e2 34px 68px);
+}
+.hero::before{ /* retro sunburst rings */
+  content:"";position:absolute;left:50%;bottom:-62%;width:150vmax;aspect-ratio:1;transform:translateX(-50%);
+  background:repeating-conic-gradient(from 0deg, rgba(251,239,213,.35) 0 6deg, transparent 6deg 18deg);
+  border-radius:50%;pointer-events:none;
+}
+.hero > *{position:relative}
+.logo{
+  /* PLACEHOLDER LOGO: swap this block for <img src="assets/logo.png" alt="Ice My Pearls" width="320" height="160"> */
+  display:inline-block;margin:0 auto 1.75rem;padding:.4rem .9rem;
+}
+.logo__word{
+  display:block;font-family:var(--display);font-size:clamp(2.6rem,13vw,4.6rem);line-height:.95;color:var(--cream);
+  -webkit-text-stroke:2px var(--plum);paint-order:stroke fill;
+  text-shadow:4px 4px 0 var(--pink), 8px 8px 0 var(--mint);
+  transform:rotate(-4deg);
+}
+.logo__gem{display:inline-block;font-size:.5em;vertical-align:super;-webkit-text-stroke:0;text-shadow:none}
+.logo small{display:block;margin-top:.6rem;font-size:.7rem;font-weight:700;letter-spacing:.1em;color:var(--pink-ink)}
+.hero h1{font-size:clamp(2.25rem,10vw,4rem);margin:0 auto .6rem;max-width:12ch}
+.hero__sub{font-size:1.15rem;max-width:30ch;margin:0 auto 1.75rem;color:var(--plum-soft);font-weight:500}
+.hero__ctas{display:flex;flex-direction:column;gap:.9rem;align-items:center}
+.hero__ctas .btn{width:min(100%,320px)}
+.hero__rating{margin-top:1.5rem;font-size:.85rem;font-weight:700;text-wrap:balance}
+
+/* wavy divider */
+.wave{display:block;width:100%;height:36px;margin-top:-1px}
+
+/* ============ Trust strip ============ */
+.trust{padding:0;background:var(--plum);color:var(--cream)}
+.trust ul{
+  list-style:none;margin:0;padding:1rem 1.25rem;display:flex;gap:.6rem;overflow-x:auto;scroll-snap-type:x mandatory;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch;
+}
+.trust ul::-webkit-scrollbar{display:none}
+.trust li{
+  flex:0 0 auto;scroll-snap-align:start;display:flex;align-items:center;gap:.4rem;
+  padding:.5rem .95rem;border-radius:999px;border:1.5px solid rgba(251,239,213,.4);font-weight:700;font-size:.95rem;white-space:nowrap;
+}
+.trust li span{color:var(--mint)}
+@media (min-width:900px){.trust ul{justify-content:center}}
+
+/* ============ Cards / services ============ */
+.group-title{display:flex;align-items:center;gap:.75rem;margin:2.5rem 0 1.1rem;font-family:var(--display);font-size:1.6rem}
+.group-title::after{content:"";flex:1;height:2.5px;background:repeating-linear-gradient(90deg,var(--plum) 0 10px,transparent 10px 16px)}
+.cards{display:grid;gap:1.1rem}
+.card{
+  background:#fff8ea;border:2.5px solid var(--plum);border-radius:var(--radius);padding:1.4rem 1.35rem 1.35rem;
+  box-shadow:6px 6px 0 var(--blush);position:relative;display:flex;flex-direction:column;
+}
+.card:nth-child(2n){box-shadow:6px 6px 0 var(--mint)}
+.card__top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-bottom:.4rem}
+.card h3{margin:0}
+.price{flex:none;text-align:right;font-weight:800;font-size:.8rem;line-height:1.2}
+.price b{display:block;font-size:1.35rem;font-family:var(--body)}
+.card p{color:var(--plum-soft);margin-bottom:.9rem}
+.card ul{margin:0 0 1.1rem;padding-left:1.1rem;color:var(--plum-soft);font-size:.97rem}
+.card ul li::marker{content:"✦  ";color:var(--pink)}
+.card .btn{margin-top:auto;align-self:flex-start}
+.tag{display:inline-block;background:var(--mint);border-radius:999px;padding:.2rem .65rem;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.6rem}
+.tag--pink{background:var(--blush)}
+.card--feature{background:var(--blush)}
+.card--addon{background:var(--mint);box-shadow:6px 6px 0 var(--pink)!important;margin-top:2.25rem}
+.materials{margin-top:1.5rem;text-align:center;font-size:.95rem;color:var(--plum-soft)}
+@media (min-width:720px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.cards--3{grid-template-columns:repeat(3,1fr)}}
+
+/* ============ Gallery ============ */
+.gallery{background:var(--blush)}
+.filters{display:flex;justify-content:center;gap:.5rem;margin-bottom:1.5rem;flex-wrap:wrap}
+.chip{
+  min-height:44px;padding:.5rem 1.1rem;border-radius:999px;border:2px solid var(--plum);background:var(--cream);
+  font:700 .95rem var(--body);color:var(--plum);cursor:pointer;
+}
+.chip[aria-pressed="true"]{background:var(--plum);color:var(--cream)}
+.masonry{columns:2;column-gap:.75rem}
+@media (min-width:720px){.masonry{columns:3;column-gap:1rem}}
+@media (min-width:1000px){.masonry{columns:4}}
+.masonry button{
+  display:block;width:100%;margin:0 0 .75rem;padding:0;border:2.5px solid var(--plum);border-radius:18px;overflow:hidden;
+  background:var(--cream);cursor:zoom-in;break-inside:avoid;position:relative;
+}
+.masonry button[hidden]{display:none}
+.masonry img{width:100%;transition:transform .35s ease}
+.masonry button:hover img{transform:scale(1.04)}
+.gallery__cta{text-align:center;margin-top:1.75rem}
+
+/* Lightbox */
+dialog.lightbox{
+  border:0;padding:0;background:transparent;max-width:100vw;max-height:100dvh;width:100vw;height:100dvh;margin:0;
+}
+dialog.lightbox::backdrop{background:rgba(59,31,43,.92)}
+.lightbox__inner{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4rem 1rem 2rem;gap:1rem}
+.lightbox img{max-height:72dvh;width:auto;max-width:100%;border-radius:18px;border:3px solid var(--cream)}
+.lightbox__cap{color:var(--cream);font-weight:700;text-align:center}
+.lightbox__close{position:absolute;top:max(1rem, env(safe-area-inset-top));right:1rem}
+.lightbox__nav{display:flex;gap:1rem}
+.icon-btn{
+  width:52px;height:52px;border-radius:50%;border:2.5px solid var(--cream);background:var(--plum);color:var(--cream);
+  font-size:1.5rem;line-height:1;display:grid;place-items:center;cursor:pointer;
+}
+
+/* ============ Steps ============ */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem;counter-reset:s}
+.steps li{
+  counter-increment:s;display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff8ea;border:2.5px solid var(--plum);border-radius:var(--radius);padding:1.25rem;
+}
+.steps li::before{
+  content:counter(s);font-family:var(--display);font-size:1.6rem;width:56px;height:56px;border-radius:50%;
+  display:grid;place-items:center;background:var(--pink);border:2.5px solid var(--plum);box-shadow:3px 3px 0 var(--mint);
+}
+.steps h3{margin:.25rem 0 .25rem;font-size:1.3rem}
+.steps p{margin:0;color:var(--plum-soft)}
+@media (min-width:900px){.steps{grid-template-columns:repeat(3,1fr)}.steps li{grid-template-columns:1fr}}
+
+/* ============ Booking ============ */
+.book{background:var(--mint)}
+.policy{
+  display:flex;gap:.9rem;align-items:flex-start;background:var(--cream);border:2.5px solid var(--plum);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;margin:0 auto 1.5rem;max-width:640px;box-shadow:5px 5px 0 var(--pink);
+}
+.policy__icon{font-size:1.6rem;line-height:1}
+.policy strong{display:block;font-size:1.1rem}
+.policy p{margin:.2rem 0 0;font-size:.95rem;color:var(--plum-soft)}
+.embed{
+  max-width:640px;margin:0 auto;background:#fff8ea;border:2.5px dashed var(--plum);border-radius:var(--radius);
+  min-height:420px;display:grid;place-items:center;text-align:center;padding:2rem 1.25rem;
+}
+.embed iframe{width:100%;min-height:640px;border:0;border-radius:16px}
+.embed__note{font-size:.95rem;color:var(--plum-soft);max-width:30ch;margin:1rem auto 1.25rem}
+.dm{text-align:center;margin-top:1.75rem}
+.dm p{font-weight:700;margin-bottom:.75rem}
+
+/* ============ FAQ ============ */
+.faq-list{max-width:720px;margin:0 auto;display:grid;gap:.75rem}
+.faq-list details{background:#fff8ea;border:2.5px solid var(--plum);border-radius:20px;overflow:hidden}
+.faq-list details[open]{box-shadow:5px 5px 0 var(--blush)}
+.faq-list summary{
+  list-style:none;cursor:pointer;padding:1.05rem 3.25rem 1.05rem 1.2rem;font-weight:800;font-size:1.05rem;position:relative;min-height:56px;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{
+  content:"+";position:absolute;right:1rem;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;
+  background:var(--blush);display:grid;place-items:center;font-size:1.3rem;transition:transform .2s ease;
+}
+.faq-list details[open] summary::after{content:"–";background:var(--mint)}
+.faq-list .a{padding:0 1.2rem 1.1rem;color:var(--plum-soft)}
+.faq-list .a ul{padding-left:1.1rem;margin:.25rem 0 0}
+.faq-sub{font-family:var(--display);font-size:1.3rem;margin:1.5rem 0 .25rem;text-align:center}
+
+/* ============ Footer ============ */
+footer{background:var(--plum);color:var(--cream);padding:3.5rem 0 2.5rem;text-align:center}
+footer .logo__word{font-size:2.6rem;text-shadow:3px 3px 0 var(--pink),6px 6px 0 var(--mint);-webkit-text-stroke:1.5px var(--plum)}
+.foot-grid{display:grid;gap:1.75rem;margin:2rem 0}
+.foot-grid h3{font-size:1.2rem;color:var(--blush);margin-bottom:.4rem}
+.foot-grid p{margin:0}
+.socials{display:flex;flex-direction:column;gap:.5rem;align-items:center}
+.socials a{color:var(--cream);font-weight:700;text-decoration:none;padding:.35rem .25rem}
+.socials a:hover{color:var(--blush);text-decoration:underline}
+footer [data-placeholder]{outline-color:var(--blush)}
+footer .ph{background:rgba(247,198,217,.18)}
+.fine{font-size:.8rem;opacity:.8;max-width:46ch;margin:2rem auto 0}
+@media (min-width:800px){.foot-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* ============ Sticky Book ============ */
+.sticky{
+  position:fixed;left:0;right:0;bottom:0;z-index:90;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom));
+  background:linear-gradient(to top, rgba(251,239,213,.98) 60%, rgba(251,239,213,0));
+  transition:transform .25s ease, opacity .25s ease;
+}
+.sticky .btn{width:100%;max-width:480px;margin:0 auto;display:flex}
+.sticky.is-hidden{transform:translateY(110%);opacity:0;pointer-events:none}
+
+/* desktop top bar */
+.topbar{display:none}
+@media (min-width:900px){
+  body{padding-bottom:0}
+  .sticky{display:none}
+  .topbar{
+    display:flex;position:sticky;top:0;z-index:90;justify-content:space-between;align-items:center;
+    padding:.6rem 2rem;background:rgba(251,239,213,.92);backdrop-filter:blur(8px);border-bottom:2px solid var(--plum);
+  }
+  .topbar__brand{font-family:var(--display);font-size:1.5rem;text-decoration:none}
+  .topbar nav{display:flex;gap:1.5rem;align-items:center;font-weight:700}
+  .topbar nav a:not(.btn){text-decoration:none}
+  .topbar nav a:not(.btn):hover{color:var(--pink-ink)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar" aria-label="Site">
+  <a class="topbar__brand" href="#top">Ice My Pearls 💎</a>
+  <nav aria-label="Primary">
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn btn--sm" href="#book">Book Now</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ============ 1. HERO ============ -->
+<section class="hero" id="top">
+  <span class="sparkle" style="top:8%;left:10%;--s:22px" aria-hidden="true"></span>
+  <span class="sparkle" style="top:16%;right:12%;--s:14px;--delay:.8s;--c:#fff" aria-hidden="true"></span>
+  <span class="sparkle" style="top:46%;left:6%;--s:12px;--delay:1.6s;--c:var(--mint)" aria-hidden="true"></span>
+  <span class="sparkle" style="top:58%;right:8%;--s:20px;--delay:.4s" aria-hidden="true"></span>
+  <span class="sparkle" style="bottom:10%;left:22%;--s:10px;--delay:2s;--c:#fff" aria-hidden="true"></span>
+
+  <div class="wrap">
+    <!-- PLACEHOLDER LOGO: replace the .logo div with
+         <img class="logo" src="assets/logo.png" alt="Ice My Pearls" width="320" height="160" fetchpriority="high"> -->
+    <div class="logo" role="img" aria-label="Ice My Pearls logo" data-placeholder>
+      <span class="logo__word">Ice My Pearls<span class="logo__gem" aria-hidden="true">💎</span></span>
+      <small>[LOGO PLACEHOLDER]</small>
+    </div>
+
+    <h1>Get Your Smile Iced 💎</h1>
+    <p class="hero__sub">Non-invasive, 100% safe tooth gems (and custom grills) in Las Vegas.</p>
+    <div class="hero__ctas">
+      <a class="btn" href="#book">Book Now</a>
+      <a class="btn btn--ghost" href="#gallery">View the Gallery</a>
+    </div>
+    <p class="hero__rating">✦ 8.6K+ iced smiles &amp; counting on <a href="https://www.instagram.com/icemypearls/" rel="noopener">@icemypearls</a> ✦</p>
+  </div>
+</section>
+
+<!-- ============ 2. TRUST STRIP ============ -->
+<section class="trust" aria-label="Why Ice My Pearls">
+  <ul>
+    <li><span aria-hidden="true">✦</span> Non-invasive</li>
+    <li><span aria-hidden="true">✦</span> 100% safe</li>
+    <li><span aria-hidden="true">✦</span> No drilling</li>
+    <li><span aria-hidden="true">✦</span> Removable</li>
+    <li><span aria-hidden="true">✦</span> 8.6K+ on Instagram</li>
+  </ul>
+</section>
+
+<!-- ============ 3. SERVICES ============ -->
+<section id="services" aria-labelledby="services-h">
+  <div class="wrap">
+    <span class="eyebrow">Menu</span>
+    <h2 id="services-h">Pick Your Sparkle</h2>
+    <p class="lede">Every appointment includes a quick consult, prep &amp; polish, and aftercare tips.</p>
+
+    <h3 class="group-title">Tooth Gems</h3>
+    <div class="cards cards--3">
+      <article class="card">
+        <div class="card__top">
+          <div><span class="tag">Fan fave</span><h3>Single Gem</h3></div>
+          <div class="price">from<b class="ph" data-placeholder>[PRICE]</b></div>
+        </div>
+        <p>One perfect little sparkle. The classic first gem: subtle, cute and totally you.</p>
+        <ul><li>Crystal or gold charm</li><li>Your choice of tooth</li><li>About <span class="ph">[DURATION]</span> min</li></ul>
+        <a class="btn btn--sm" href="#book">Book this</a>
+      </article>
+
+      <article class="card">
+        <div class="card__top">
+          <div><span class="tag tag--pink">Stack it</span><h3>Multi-Gem Sets</h3></div>
+          <div class="price">from<b class="ph" data-placeholder>[PRICE]</b></div>
+        </div>
+        <p>2, 3, 5 or a full smile line. Mix shapes, colors and charms for a curated look.</p>
+        <ul><li>2 gems · <span class="ph">[PRICE]</span></li><li>3 gems · <span class="ph">[PRICE]</span></li><li>5+ gems · <span class="ph">[PRICE]</span></li></ul>
+        <a class="btn btn--sm" href="#book">Book this</a>
+      </article>
+
+      <article class="card card--feature">
+        <div class="card__top">
+          <div><span class="tag">One of one</span><h3>Custom Designs</h3></div>
+          <div class="price">from<b class="ph" data-placeholder>[PRICE]</b></div>
+        </div>
+        <p>Butterflies, hearts, initials, Vegas-worthy clusters. Send your inspo and we'll design it with you.</p>
+        <ul><li>Design consult included</li><li>Gold, crystal &amp; colored gems</li></ul>
+        <a class="btn btn--sm btn--plum" href="#book">Book a custom</a>
+      </article>
+    </div>
+
+    <h3 class="group-title">Grills</h3>
+    <div class="cards">
+      <article class="card card--feature">
+        <div class="card__top">
+          <div><span class="tag">Made to fit</span><h3>Custom Grills</h3></div>
+          <div class="price">from<b class="ph" data-placeholder>[PRICE]</b></div>
+        </div>
+        <p>Molded to your teeth for a snug, comfy fit. Pick your metal, your teeth and your level of ice.</p>
+        <ul>
+          <li>Metals: <span class="ph">[METAL OPTIONS e.g. gold / silver]</span></li>
+          <li>Plain, cut or iced-out finishes</li>
+          <li>Ready in <span class="ph">[TURNAROUND]</span></li>
+        </ul>
+        <a class="btn btn--sm btn--plum" href="#book">Book a fitting</a>
+      </article>
+
+      <article class="card">
+        <div class="card__top">
+          <div><span class="tag tag--pink">Starter</span><h3>Single Caps &amp; Add-ons</h3></div>
+          <div class="price">from<b class="ph" data-placeholder>[PRICE]</b></div>
+        </div>
+        <p>Not ready for a full set? Start with one or two caps, or add gems and details to a grill.</p>
+        <ul><li>Single or double caps</li><li>Gem setting on grills · <span class="ph">[PRICE]</span></li></ul>
+        <a class="btn btn--sm" href="#book">Book this</a>
+      </article>
+    </div>
+
+    <p class="materials">✦ Materials: <span class="ph" data-placeholder>[e.g. genuine Swarovski crystals · 18k gold charms]</span> ✦</p>
+
+    <article class="card card--addon">
+      <span class="tag tag--pink">Sister brand · Add-on</span>
+      <h3>Make those pearls whiter ✨</h3>
+      <p>Pair your gem with teeth whitening from our sister studio <strong>@whitenmypearls</strong>. Brighter base, bigger sparkle.</p>
+      <a class="btn btn--sm btn--plum" href="https://www.instagram.com/whitenmypearls/" target="_blank" rel="noopener">Visit @whitenmypearls</a>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 4. GALLERY ============ -->
+<section class="gallery" id="gallery" aria-labelledby="gallery-h">
+  <span class="sparkle" style="top:5%;right:10%;--s:18px" aria-hidden="true"></span>
+  <div class="wrap">
+    <span class="eyebrow">Fresh ice</span>
+    <h2 id="gallery-h">The Gallery</h2>
+    <p class="lede">Real clients, real sparkle. Tap any photo to see it up close.</p>
+
+    <div class="filters" role="group" aria-label="Filter photos">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-filter="gem" aria-pressed="false">Gems</button>
+      <button class="chip" type="button" data-filter="grill" aria-pressed="false">Grills</button>
+    </div>
+
+    <!-- PLACEHOLDER PHOTOS: replace each src with a real close-up (WebP/JPG ~800px wide),
+         keep width/height matching the real image ratio, and write a specific alt. -->
+    <div class="masonry" id="masonry">
+      <button type="button" data-kind="gem"><img src="assets/gallery/photo-1.svg" width="400" height="560" loading="lazy" decoding="async" alt="Single crystal tooth gem on front tooth (placeholder)"></button>
+      <button type="button" data-kind="grill"><img src="assets/gallery/photo-2.svg" width="400" height="420" loading="lazy" decoding="async" alt="Custom gold grill on bottom teeth (placeholder)"></button>
+      <button type="button" data-kind="gem"><img src="assets/gallery/photo-3.svg" width="400" height="480" loading="lazy" decoding="async" alt="Three-gem set on canine teeth (placeholder)"></button>
+      <button type="button" data-kind="gem"><img src="assets/gallery/photo-4.svg" width="400" height="620" loading="lazy" decoding="async" alt="Custom butterfly gem design (placeholder)"></button>
+      <button type="button" data-kind="grill"><img src="assets/gallery/photo-5.svg" width="400" height="520" loading="lazy" decoding="async" alt="Iced-out grill close-up (placeholder)"></button>
+      <button type="button" data-kind="gem"><img src="assets/gallery/photo-6.svg" width="400" height="400" loading="lazy" decoding="async" alt="Gold heart charm on tooth (placeholder)"></button>
+      <button type="button" data-kind="grill"><img src="assets/gallery/photo-7.svg" width="400" height="600" loading="lazy" decoding="async" alt="Single gold cap on canine (placeholder)"></button>
+      <button type="button" data-kind="gem"><img src="assets/gallery/photo-8.svg" width="400" height="460" loading="lazy" decoding="async" alt="Pink and clear gem smile line (placeholder)"></button>
+      <button type="button" data-kind="gem"><img src="assets/gallery/photo-9.svg" width="400" height="540" loading="lazy" decoding="async" alt="Gem cluster design (placeholder)"></button>
+      <button type="button" data-kind="grill"><img src="assets/gallery/photo-10.svg" width="400" height="440" loading="lazy" decoding="async" alt="Silver grill with gem setting (placeholder)"></button>
+    </div>
+
+    <div class="gallery__cta">
+      <a class="btn btn--plum" href="https://www.instagram.com/icemypearls/" target="_blank" rel="noopener">Follow @icemypearls</a>
+    </div>
+  </div>
+</section>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <div class="lightbox__inner">
+    <button class="icon-btn lightbox__close" type="button" data-close aria-label="Close">×</button>
+    <img id="lb-img" src="" alt="">
+    <p class="lightbox__cap" id="lb-cap"></p>
+    <div class="lightbox__nav">
+      <button class="icon-btn" type="button" data-prev aria-label="Previous photo">‹</button>
+      <button class="icon-btn" type="button" data-next aria-label="Next photo">›</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- ============ 5. HOW IT WORKS ============ -->
+<section aria-labelledby="how-h">
+  <div class="wrap">
+    <span class="eyebrow">Easy as 1, 2, 3</span>
+    <h2 id="how-h">How It Works</h2>
+    <p class="lede">From DM to iced in three steps.</p>
+    <ol class="steps">
+      <li><div><h3>Pick your design</h3><p>Browse the gallery or bring your own inspo. Single gem, set, custom or grills.</p></div></li>
+      <li><div><h3>Pay deposit to lock your spot</h3><p>Choose a time and pay your deposit. It comes off your total on the day.</p></div></li>
+      <li><div><h3>Get iced</h3><p>Pop in, relax and leave sparkling. Gems take about <span class="ph" data-placeholder>[15–30]</span> min.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 6. BOOKING ============ -->
+<section class="book" id="book" aria-labelledby="book-h">
+  <span class="sparkle" style="top:6%;left:8%;--s:16px" aria-hidden="true"></span>
+  <span class="sparkle" style="top:12%;right:10%;--s:22px;--delay:1s;--c:#fff" aria-hidden="true"></span>
+  <div class="wrap">
+    <span class="eyebrow">Your chair awaits</span>
+    <h2 id="book-h">Book Your Spot</h2>
+
+    <div class="policy" role="note">
+      <span class="policy__icon" aria-hidden="true">💎</span>
+      <div>
+        <strong>Deposit required to book, applied to your service.</strong>
+        <p>Deposit: <span class="ph" data-placeholder>[DEPOSIT]</span>. Reschedules with <span class="ph" data-placeholder>[24h]</span> notice. Late cancels / no-shows forfeit the deposit.</p>
+      </div>
+    </div>
+
+    <div class="embed" id="booking-embed" data-placeholder>
+      <!--
+        PLACEHOLDER BOOKING WIDGET: paste ONE of these and delete the fallback <div> below.
+
+        Square Appointments:
+          <iframe src="https://book.squareup.com/appointments/[SQUARE_ID]/location/[LOCATION_ID]/services" title="Book an appointment" loading="lazy"></iframe>
+
+        Acuity:
+          <iframe src="https://app.acuityscheduling.com/schedule.php?owner=[OWNER_ID]" title="Book an appointment" loading="lazy"></iframe>
+          <script src="https://embed.acuityscheduling.com/js/embed.js" async></script>
+
+        Calendly:
+          <div class="calendly-inline-widget" data-url="https://calendly.com/[HANDLE]" style="min-width:320px;height:700px;width:100%"></div>
+          <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+        GlossGenius / Goldie / Fresha: most offer only a booking link. Use the fallback button with [BOOKING_URL].
+      -->
+      <div>
+        <p style="font-family:var(--display);font-size:1.5rem;margin:0">Booking calendar</p>
+        <p class="embed__note">[BOOKING WIDGET PLACEHOLDER] Square, Acuity or Calendly embed goes here.</p>
+        <a class="btn" href="[BOOKING_URL]" target="_blank" rel="noopener">Open Booking</a>
+      </div>
+    </div>
+
+    <div class="dm">
+      <p>Prefer to DM? Custom ideas, grill quotes, questions?</p>
+      <a class="btn btn--ghost" href="https://ig.me/m/icemypearls" target="_blank" rel="noopener">Message us on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. FAQ ============ -->
+<section id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <span class="eyebrow">Good questions</span>
+    <h2 id="faq-h">FAQ</h2>
+    <p class="lede">Everything you're wondering before you get iced.</p>
+
+    <div class="faq-list">
+      <details>
+        <summary>Does it hurt?</summary>
+        <div class="a"><p>Nope! There's no drilling and no needles. The gem is bonded to the surface of your tooth, so it feels like a quick polish. Most people say it's the most relaxing appointment they've had.</p></div>
+      </details>
+      <details>
+        <summary>How long do gems last?</summary>
+        <div class="a"><p>Usually <span class="ph" data-placeholder>[6–24 months]</span>, depending on placement, gem type and how you treat it. Touch-ups available any time.</p></div>
+      </details>
+      <details>
+        <summary>Is it safe for my enamel?</summary>
+        <div class="a"><p>Yes. Gems sit on top of your tooth using an enamel-safe bonding process. Nothing is drilled, filed or permanently altered. If you have veneers, crowns or ongoing dental work, check with your dentist first.</p></div>
+      </details>
+      <details>
+        <summary>Can I eat normally?</summary>
+        <div class="a"><p>Yep! Wait about <span class="ph" data-placeholder>[30 min]</span> after your appointment, then eat as usual. For the first 24 hours, skip super hard or sticky foods on the gem.</p></div>
+      </details>
+      <details>
+        <summary>How do I remove it?</summary>
+        <div class="a"><p>Book a quick removal and we'll gently pop it off and polish the tooth. Removal: <span class="ph" data-placeholder>[PRICE]</span>. Please don't pick or pry it off yourself.</p></div>
+      </details>
+      <details>
+        <summary>Aftercare tips</summary>
+        <div class="a"><ul>
+          <li>Don't touch, poke or tongue the gem for the first 24h.</li>
+          <li>Brush gently with a soft toothbrush. Floss carefully around it.</li>
+          <li>Avoid biting into very hard foods (ice, hard candy) with that tooth.</li>
+          <li>Keep up regular dental cleanings. Let your hygienist know it's there.</li>
+        </ul></div>
+      </details>
+
+      <p class="faq-sub">Grills</p>
+      <details>
+        <summary>How do grills get fitted?</summary>
+        <div class="a"><p>We take a quick, comfy mold of your teeth at your appointment. Your grill is custom made from that mold so it fits snug and feels natural.</p></div>
+      </details>
+      <details>
+        <summary>How long until my grill is ready?</summary>
+        <div class="a"><p>Usually <span class="ph" data-placeholder>[TURNAROUND]</span> from your fitting. We'll message you when it's ready to pick up.</p></div>
+      </details>
+      <details>
+        <summary>Can I eat or sleep in my grill?</summary>
+        <div class="a"><p>Grills are removable. Take them out to eat and sleep, rinse after wearing, and store in the case. Clean with a soft brush and mild soap.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ 8. FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <span class="logo__word" style="transform:rotate(-3deg)">Ice My Pearls</span>
+    <div class="foot-grid">
+      <div>
+        <h3>Find us</h3>
+        <p><span class="ph" data-placeholder>[ADDRESS]</span><br>Las Vegas, NV</p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p><span class="ph" data-placeholder>[HOURS]</span><br>By appointment</p>
+      </div>
+      <div>
+        <h3>Follow the sparkle</h3>
+        <div class="socials">
+          <a href="https://www.instagram.com/icemypearls/" target="_blank" rel="noopener">@icemypearls</a>
+          <a href="https://www.instagram.com/whitenmypearls/" target="_blank" rel="noopener">@whitenmypearls</a>
+          <a href="https://www.instagram.com/iced4life/" target="_blank" rel="noopener">@iced4life</a>
+        </div>
+      </div>
+    </div>
+    <a class="btn" href="#book">Book Now</a>
+    <p class="fine">Tooth gems and grills are cosmetic, not a dental treatment. If you have dental concerns, check with your dentist first. © <span id="yr">2026</span> Ice My Pearls · Las Vegas, NV</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky">
+  <a class="btn" href="#book">Book Now 💎</a>
+</div>
+
+<script>
+(() => {
+  // year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // sticky Book bar: hide while the booking section is on screen
+  const sticky = document.getElementById('sticky');
+  const book = document.getElementById('book');
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => sticky.classList.toggle('is-hidden', e.isIntersecting), { threshold: 0.15 }).observe(book);
+  }
+
+  // gallery filters
+  const tiles = [...document.querySelectorAll('#masonry button')];
+  document.querySelectorAll('.chip').forEach(chip => chip.addEventListener('click', () => {
+    document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c === chip));
+    const f = chip.dataset.filter;
+    tiles.forEach(t => t.hidden = f !== 'all' && t.dataset.kind !== f);
+  }));
+
+  // lightbox
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lb-img');
+  const lbCap = document.getElementById('lb-cap');
+  let idx = 0, lastFocus = null;
+  const visible = () => tiles.filter(t => !t.hidden);
+  const show = i => {
+    const v = visible(); idx = (i + v.length) % v.length;
+    const img = v[idx].querySelector('img');
+    lbImg.src = img.currentSrc || img.src; lbImg.alt = img.alt; lbCap.textContent = img.alt;
+  };
+  tiles.forEach(t => t.addEventListener('click', () => {
+    lastFocus = t; show(visible().indexOf(t));
+    if (typeof lb.showModal === 'function') lb.showModal(); else lb.setAttribute('open', '');
+  }));
+  lb.querySelector('[data-close]').addEventListener('click', () => lb.close());
+  lb.querySelector('[data-prev]').addEventListener('click', () => show(idx - 1));
+  lb.querySelector('[data-next]').addEventListener('click', () => show(idx + 1));
+  lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('lightbox__inner')) lb.close(); });
+  lb.addEventListener('close', () => lastFocus && lastFocus.focus());
+  lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(idx - 1); if (e.key === 'ArrowRight') show(idx + 1); });
+  let x0 = null;
+  lb.addEventListener('touchstart', e => x0 = e.touches[0].clientX, { passive: true });
+  lb.addEventListener('touchend', e => {
+    if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 40) show(idx + (dx < 0 ? 1 : -1)); x0 = null;
+  });
+})();
+</script>
+</body>
+</html>
