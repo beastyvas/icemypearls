@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Shrikhand&display=swap" rel="stylesheet">
 
-<!-- LocalBusiness schema. PLACEHOLDER values in [BRACKETS]. -->
+<!-- LocalBusiness schema (address, phone & hours from their Google listing). -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,21 +32,22 @@
   "description": "Non-invasive tooth gems and custom grills in Las Vegas.",
   "url": "[SITE_URL]",
   "image": "assets/og-image.jpg",
-  "telephone": "[PHONE]",
+  "telephone": "+1-725-696-2372",
   "priceRange": "$$",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "[STREET_ADDRESS]",
+    "streetAddress": "9765 W Charleston Blvd",
     "addressLocality": "Las Vegas",
     "addressRegion": "NV",
-    "postalCode": "[ZIP]",
+    "postalCode": "89117",
     "addressCountry": "US"
   },
   "areaServed": "Las Vegas, NV",
   "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "[OPENS e.g. 10:00]", "closes": "[CLOSES e.g. 19:00]" }
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "11:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "14:00", "closes": "19:00" }
   ],
-  "knowsAbout": ["Tooth gems", "Custom grills", "Swarovski tooth gems", "18k gold tooth charms"],
+  "knowsAbout": ["Tooth gems", "Custom grills", "Professional teeth whitening", "18k gold tooth charms", "Opal tooth gems"],
   "makesOffer": [
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Single tooth gem" } },
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Multi-gem set" } },
@@ -66,9 +67,9 @@
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "Does it hurt?", "acceptedAnswer": { "@type": "Answer", "text": "Nope. Gems are bonded to the surface of your tooth with no drilling and no needles. It feels like a quick polish." } },
-    { "@type": "Question", "name": "How long do tooth gems last?", "acceptedAnswer": { "@type": "Answer", "text": "Typically 6 to 24 months depending on placement, gem type and aftercare." } },
+    { "@type": "Question", "name": "How long do tooth gems last?", "acceptedAnswer": { "@type": "Answer", "text": "Anywhere from a few months to several years, depending on your habits, oral care and how well they are maintained. Every gem comes with a 30-day guarantee: one complimentary replacement within 30 days." } },
     { "@type": "Question", "name": "Is it safe for my enamel?", "acceptedAnswer": { "@type": "Answer", "text": "Gems are applied with an enamel-safe bonding process that sits on top of the tooth. Nothing is drilled or filed." } },
-    { "@type": "Question", "name": "Can I eat normally?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Wait a short time after your appointment, then eat as usual. Go easy on very hard or sticky foods on the gem." } },
+    { "@type": "Question", "name": "Can I eat normally?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Just avoid biting directly onto your gem with hard, crunchy or sticky foods, since too much pressure can loosen it." } },
     { "@type": "Question", "name": "How do I remove a tooth gem?", "acceptedAnswer": { "@type": "Answer", "text": "Book a removal and it is gently popped off and polished. Please do not pick it off yourself." } },
     { "@type": "Question", "name": "How do grills get fitted?", "acceptedAnswer": { "@type": "Answer", "text": "A quick, comfortable mold is taken of your teeth, then your grill is custom made to fit." } }
   ]
@@ -166,7 +167,7 @@ section{padding:4.5rem 0;position:relative}
   display:inline-block;margin:0 auto 1.75rem;padding:.4rem .9rem;
 }
 .logo__word{
-  display:block;font-family:var(--display);font-size:clamp(2.6rem,13vw,4.6rem);line-height:.95;color:var(--cream);
+  display:block;font-family:var(--display);font-size:clamp(2.6rem,13vw,4.6rem);line-height:.95;color:#EFD3A4;
   -webkit-text-stroke:2px var(--plum);paint-order:stroke fill;
   text-shadow:4px 4px 0 var(--pink), 8px 8px 0 var(--mint);
   transform:rotate(-4deg);
@@ -292,6 +293,7 @@ dialog.lightbox::backdrop{background:rgba(59,31,43,.92)}
 .embed__note{font-size:.95rem;color:var(--plum-soft);max-width:30ch;margin:1rem auto 1.25rem}
 .dm{text-align:center;margin-top:1.75rem}
 .dm p{font-weight:700;margin-bottom:.75rem}
+.dm__btns{display:flex;flex-direction:column;align-items:center;gap:.8rem}
 
 /* ============ FAQ ============ */
 .faq-list{max-width:720px;margin:0 auto;display:grid;gap:.75rem}
@@ -316,6 +318,7 @@ footer .logo__word{font-size:2.6rem;text-shadow:3px 3px 0 var(--pink),6px 6px 0 
 .foot-grid{display:grid;gap:1.75rem;margin:2rem 0}
 .foot-grid h3{font-size:1.2rem;color:var(--blush);margin-bottom:.4rem}
 .foot-grid p{margin:0}
+.foot-grid p a{color:var(--blush);font-weight:700}
 .socials{display:flex;flex-direction:column;gap:.5rem;align-items:center}
 .socials a{color:var(--cream);font-weight:700;text-decoration:none;padding:.35rem .25rem}
 .socials a:hover{color:var(--blush);text-decoration:underline}
@@ -375,9 +378,8 @@ footer .ph{background:rgba(247,198,217,.18)}
   <div class="wrap">
     <!-- PLACEHOLDER LOGO: replace the .logo div with
          <img class="logo" src="assets/logo.png" alt="Ice My Pearls" width="320" height="160" fetchpriority="high"> -->
-    <div class="logo" role="img" aria-label="Ice My Pearls logo" data-placeholder>
+    <div class="logo" role="img" aria-label="Ice My Pearls logo">
       <span class="logo__word">Ice My Pearls<span class="logo__gem" aria-hidden="true">💎</span></span>
-      <small>[LOGO PLACEHOLDER]</small>
     </div>
 
     <h1>Get Your Smile Iced 💎</h1>
@@ -401,6 +403,7 @@ footer .ph{background:rgba(247,198,217,.18)}
     <li><span aria-hidden="true">✦</span> 100% safe</li>
     <li><span aria-hidden="true">✦</span> No drilling</li>
     <li><span aria-hidden="true">✦</span> Removable</li>
+    <li><span aria-hidden="true">✦</span> 30-day guarantee</li>
     <li><span aria-hidden="true">✦</span> 8.6K+ on Instagram</li>
   </ul>
 </section>
@@ -420,7 +423,7 @@ footer .ph{background:rgba(247,198,217,.18)}
           <div class="price">from<b class="ph" data-placeholder>[PRICE]</b></div>
         </div>
         <p>One perfect little sparkle. The classic first gem: subtle, cute and totally you.</p>
-        <ul><li>Crystal or gold charm</li><li>Your choice of tooth</li><li>About <span class="ph">[DURATION]</span> min</li></ul>
+        <ul><li>Crystal or gold charm</li><li>Your choice of tooth</li><li>About 15–30 min</li></ul>
         <a class="btn btn--sm" href="#book">Book this</a>
       </article>
 
@@ -455,7 +458,7 @@ footer .ph{background:rgba(247,198,217,.18)}
         <img class="card__thumb" src="assets/gallery/gold-grill.webp" width="800" height="703" loading="lazy" decoding="async" alt="9kt solid gold grill">
         <p>Molded to your teeth for a snug, comfy fit. Pick your metal, your teeth and your level of ice.</p>
         <ul>
-          <li>9kt solid gold or silver <span class="ph">[+ other metals?]</span></li>
+          <li>9kt solid gold, silver or 24kt gold-plated silver</li>
           <li>Plain, cut or iced-out finishes</li>
           <li>Ready in <span class="ph">[TURNAROUND]</span></li>
         </ul>
@@ -467,19 +470,19 @@ footer .ph{background:rgba(247,198,217,.18)}
           <div><span class="tag tag--pink">Starter</span><h3>Single Caps &amp; Add-ons</h3></div>
           <div class="price">from<b class="ph" data-placeholder>[PRICE]</b></div>
         </div>
-        <img class="card__thumb" src="assets/gallery/silver-heart-grill.webp" width="800" height="717" loading="lazy" decoding="async" alt="Silver grill with heart cutout">
+        <img class="card__thumb" src="assets/gallery/gold-star-grill.webp" width="800" height="1095" loading="lazy" decoding="async" alt="Custom gold star single-tooth grill">
         <p>Not ready for a full set? Start with one or two caps, or add gems and details to a grill.</p>
         <ul><li>Single or double caps</li><li>Gem setting on grills · <span class="ph">[PRICE]</span></li></ul>
         <a class="btn btn--sm" href="#book">Book this</a>
       </article>
     </div>
 
-    <p class="materials">✦ Materials: <span class="ph" data-placeholder>[e.g. genuine Swarovski crystals · 18k gold charms]</span> ✦</p>
+    <p class="materials">✦ Crystals, rhinestones, iridescent opals &amp; 18kt gold charms ✦</p>
 
     <article class="card card--addon">
-      <span class="tag tag--pink">Sister brand · Add-on</span>
-      <h3>Make those pearls whiter ✨</h3>
-      <p>Pair your gem with teeth whitening from our sister studio <strong>@whitenmypearls</strong>. Brighter base, bigger sparkle.</p>
+      <span class="tag tag--pink">Add-on · Sister brand</span>
+      <h3>Professional teeth whitening ✨</h3>
+      <p>Brighter base, bigger sparkle. Pair your gems with professional whitening from our sister brand <strong>@whitenmypearls</strong>.</p>
       <a class="btn btn--sm btn--plum" href="https://www.instagram.com/whitenmypearls/" target="_blank" rel="noopener">Visit @whitenmypearls</a>
     </article>
   </div>
@@ -504,10 +507,15 @@ footer .ph{background:rgba(247,198,217,.18)}
       <button type="button" data-kind="gem"><img src="assets/gallery/angel-cluster.webp" width="800" height="670" loading="lazy" decoding="async" alt="Angel cluster set: pink hearts, stars and crystal clusters"></button>
       <button type="button" data-kind="gem"><img src="assets/gallery/gold-star.webp" width="800" height="619" loading="lazy" decoding="async" alt="Gold star outline charm with crystal and color gems"></button>
       <button type="button" data-kind="grill"><img src="assets/gallery/gold-grill.webp" width="800" height="703" loading="lazy" decoding="async" alt="9kt solid gold open-face and solid cap grill"></button>
-      <button type="button" data-kind="gem"><img src="assets/gallery/gold-spider.webp" width="800" height="454" loading="lazy" decoding="async" alt="18k gold spider charm on front tooth"></button>
-      <button type="button" data-kind="grill"><img src="assets/gallery/silver-heart-grill.webp" width="800" height="717" loading="lazy" decoding="async" alt="Custom silver grill with heart cutout"></button>
+      <button type="button" data-kind="gem"><img src="assets/gallery/pastel-set.webp" width="800" height="740" loading="lazy" decoding="async" alt="Pastel set: crystal butterfly and colored gems on bottom teeth"></button>
+      <button type="button" data-kind="grill"><img src="assets/gallery/orb-grill.webp" width="800" height="1027" loading="lazy" decoding="async" alt="Silver open-face grill with orb charm"></button>
+      <button type="button" data-kind="gem"><img src="assets/gallery/gold-spider.webp" width="800" height="454" loading="lazy" decoding="async" alt="18kt gold spider charm on front tooth"></button>
+      <button type="button" data-kind="gem"><img src="assets/gallery/spider-cross.webp" width="800" height="1027" loading="lazy" decoding="async" alt="Gold spider charm, crystal cross and butterfly gems"></button>
+      <button type="button" data-kind="grill"><img src="assets/gallery/gold-star-grill.webp" width="800" height="1095" loading="lazy" decoding="async" alt="Custom gold four-point star single-tooth grill"></button>
       <button type="button" data-kind="gem"><img src="assets/gallery/gold-pink.webp" width="800" height="832" loading="lazy" decoding="async" alt="Pink crystal outline with a gold star charm"></button>
+      <button type="button" data-kind="grill"><img src="assets/gallery/silver-heart-grill.webp" width="800" height="717" loading="lazy" decoding="async" alt="Custom silver grill with heart cutout"></button>
       <button type="button" data-kind="gem"><img src="assets/gallery/zipper-kitty.webp" width="800" height="583" loading="lazy" decoding="async" alt="Crystal zipper lines and a Hello Kitty charm"></button>
+      <button type="button" data-kind="grill"><img src="assets/gallery/gold-plated-grill.webp" width="800" height="740" loading="lazy" decoding="async" alt="Custom 24kt gold-plated silver grill"></button>
       <button type="button" data-kind="gem"><img src="assets/gallery/silver-outline.webp" width="800" height="913" loading="lazy" decoding="async" alt="Silver outline tooth gem with a grill effect"></button>
     </div>
 
@@ -537,8 +545,8 @@ footer .ph{background:rgba(247,198,217,.18)}
     <p class="lede">From DM to iced in three steps.</p>
     <ol class="steps">
       <li><div><h3>Pick your design</h3><p>Browse the gallery or bring your own inspo. Single gem, set, custom or grills.</p></div></li>
-      <li><div><h3>Pay deposit to lock your spot</h3><p>Choose a time and pay your deposit. It comes off your total on the day.</p></div></li>
-      <li><div><h3>Get iced</h3><p>Pop in, relax and leave sparkling. Gems take about <span class="ph" data-placeholder>[15–30]</span> min.</p></div></li>
+      <li><div><h3>Pay deposit to lock your spot</h3><p>Send us a message, pick a time and pay your deposit. It comes off your total on the day.</p></div></li>
+      <li><div><h3>Get iced</h3><p>Pop in, relax and leave sparkling. Most gem appointments take about 15–30 min.</p></div></li>
     </ol>
   </div>
 </section>
@@ -555,7 +563,7 @@ footer .ph{background:rgba(247,198,217,.18)}
       <span class="policy__icon" aria-hidden="true">💎</span>
       <div>
         <strong>Deposit required to book, applied to your service.</strong>
-        <p>Deposit: <span class="ph" data-placeholder>[DEPOSIT]</span>. Reschedules with <span class="ph" data-placeholder>[24h]</span> notice. Late cancels / no-shows forfeit the deposit.</p>
+        <p>Deposit amount varies by service. It's forfeited if you cancel less than 48 hrs ahead or arrive more than 10 min late, and rebooking needs a new deposit.</p>
       </div>
     </div>
 
@@ -579,13 +587,16 @@ footer .ph{background:rgba(247,198,217,.18)}
       <div>
         <p style="font-family:var(--display);font-size:1.5rem;margin:0">Booking calendar</p>
         <p class="embed__note">[BOOKING WIDGET PLACEHOLDER] Square, Acuity or Calendly embed goes here.</p>
-        <a class="btn" href="[BOOKING_URL]" target="_blank" rel="noopener">Open Booking</a>
+        <a class="btn" href="https://ig.me/m/icemypearls" target="_blank" rel="noopener">Message to Book</a>
       </div>
     </div>
 
     <div class="dm">
       <p>Prefer to DM? Custom ideas, grill quotes, questions?</p>
-      <a class="btn btn--ghost" href="https://ig.me/m/icemypearls" target="_blank" rel="noopener">Message us on Instagram</a>
+      <div class="dm__btns">
+        <a class="btn btn--ghost" href="https://ig.me/m/icemypearls" target="_blank" rel="noopener">Message us on Instagram</a>
+        <a class="btn btn--ghost btn--sm" href="tel:+17256962372">Call (725) 696-2372</a>
+      </div>
     </div>
   </div>
 </section>
@@ -604,7 +615,7 @@ footer .ph{background:rgba(247,198,217,.18)}
       </details>
       <details>
         <summary>How long do gems last?</summary>
-        <div class="a"><p>Usually <span class="ph" data-placeholder>[6–24 months]</span>, depending on placement, gem type and how you treat it. Touch-ups available any time.</p></div>
+        <div class="a"><p>Anywhere from a few months to several years! It depends on your habits, oral care and how well they're maintained.</p></div>
       </details>
       <details>
         <summary>Is it safe for my enamel?</summary>
@@ -612,19 +623,23 @@ footer .ph{background:rgba(247,198,217,.18)}
       </details>
       <details>
         <summary>Can I eat normally?</summary>
-        <div class="a"><p>Yep! Wait about <span class="ph" data-placeholder>[30 min]</span> after your appointment, then eat as usual. For the first 24 hours, skip super hard or sticky foods on the gem.</p></div>
+        <div class="a"><p>Yep! Just avoid biting directly onto your gem with hard, crunchy or sticky foods. Too much pressure can loosen it or knock it off.</p></div>
       </details>
       <details>
         <summary>How do I remove it?</summary>
-        <div class="a"><p>Book a quick removal and we'll gently pop it off and polish the tooth. Removal: <span class="ph" data-placeholder>[PRICE]</span>. Please don't pick or pry it off yourself.</p></div>
+        <div class="a"><p>Book a quick removal and we'll gently pop it off and polish the tooth. Please don't pick or pry it off yourself.</p></div>
+      </details>
+      <details>
+        <summary>What if my gem falls off?</summary>
+        <div class="a"><p>Every gem comes with a <strong>30-day guarantee</strong>: if it comes off within 30 days of your appointment, you get one complimentary replacement. The replacement appointment has to be kept as booked, or it's forfeited. After 30 days it counts as normal wear, and the regular replacement fee applies.</p></div>
       </details>
       <details>
         <summary>Aftercare tips</summary>
         <div class="a"><ul>
-          <li>Don't touch, poke or tongue the gem for the first 24h.</li>
-          <li>Brush gently with a soft toothbrush. Floss carefully around it.</li>
-          <li>Avoid biting into very hard foods (ice, hard candy) with that tooth.</li>
-          <li>Keep up regular dental cleanings. Let your hygienist know it's there.</li>
+          <li>Don't bite directly onto your gem with hard, crunchy or sticky foods.</li>
+          <li>Keep up your normal brushing, but brush gently and don't scrub the gem.</li>
+          <li>Floss carefully around it and don't pull the floss against the gem.</li>
+          <li>Results vary person to person, so good aftercare = longer-lasting sparkle.</li>
         </ul></div>
       </details>
 
@@ -654,11 +669,11 @@ footer .ph{background:rgba(247,198,217,.18)}
     <div class="foot-grid">
       <div>
         <h3>Find us</h3>
-        <p><span class="ph" data-placeholder>[ADDRESS]</span><br>Las Vegas, NV</p>
+        <p>9765 W Charleston Blvd<br>Las Vegas, NV 89117<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Ice+My+Pearls+9765+W+Charleston+Blvd+Las+Vegas+NV+89117" target="_blank" rel="noopener">Get directions</a> · <a href="tel:+17256962372">(725) 696-2372</a></p>
       </div>
       <div>
         <h3>Hours</h3>
-        <p><span class="ph" data-placeholder>[HOURS]</span><br>By appointment</p>
+        <p>Mon–Sat 11am–7pm<br>Sun 2pm–7pm<br>Book by appointment</p>
       </div>
       <div>
         <h3>Follow the sparkle</h3>
