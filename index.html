@@ -163,17 +163,9 @@ section{padding:4.5rem 0;position:relative}
 }
 .hero > *{position:relative}
 .logo{
-  /* PLACEHOLDER LOGO: swap this block for <img src="assets/logo.png" alt="Ice My Pearls" width="320" height="160"> */
-  display:inline-block;margin:0 auto 1.75rem;padding:.4rem .9rem;
+  display:block;margin:0 auto 1.5rem;width:min(82%,340px);height:auto;transform:rotate(-3deg);
+  filter:drop-shadow(0 6px 14px rgba(59,31,43,.18));
 }
-.logo__word{
-  display:block;font-family:var(--display);font-size:clamp(2.6rem,13vw,4.6rem);line-height:.95;color:#EFD3A4;
-  -webkit-text-stroke:2px var(--plum);paint-order:stroke fill;
-  text-shadow:4px 4px 0 var(--pink), 8px 8px 0 var(--mint);
-  transform:rotate(-4deg);
-}
-.logo__gem{display:inline-block;font-size:.5em;vertical-align:super;-webkit-text-stroke:0;text-shadow:none}
-.logo small{display:block;margin-top:.6rem;font-size:.7rem;font-weight:700;letter-spacing:.1em;color:var(--pink-ink)}
 .hero h1{font-size:clamp(2.25rem,10vw,4rem);margin:0 auto .6rem;max-width:12ch}
 .hero__sub{font-size:1.15rem;max-width:30ch;margin:0 auto 1.75rem;color:var(--plum-soft);font-weight:500}
 .hero__photo{margin:0 auto 2rem;width:min(78%,340px);background:#fff8ea;padding:10px 10px 6px;border:2.5px solid var(--plum);border-radius:20px;box-shadow:6px 6px 0 var(--mint);transform:rotate(-3deg)}
@@ -314,26 +306,7 @@ dialog.lightbox::backdrop{background:rgba(59,31,43,.92)}
 
 /* ============ Footer ============ */
 footer{background:var(--plum);color:var(--cream);padding:3.5rem 0 2.5rem;text-align:center}
-footer .logo__word{font-size:2.6rem;text-shadow:3px 3px 0 var(--pink),6px 6px 0 var(--mint);-webkit-text-stroke:1.5px var(--plum)}
-.foot-grid{display:grid;gap:1.75rem;margin:2rem 0}
-.foot-grid h3{font-size:1.2rem;color:var(--blush);margin-bottom:.4rem}
-.foot-grid p{margin:0}
-.foot-grid p a{color:var(--blush);font-weight:700}
-.socials{display:flex;flex-direction:column;gap:.5rem;align-items:center}
-.socials a{color:var(--cream);font-weight:700;text-decoration:none;padding:.35rem .25rem}
-.socials a:hover{color:var(--blush);text-decoration:underline}
-footer [data-placeholder]{outline-color:var(--blush)}
-footer .ph{background:rgba(247,198,217,.18)}
-.fine{font-size:.8rem;opacity:.8;max-width:46ch;margin:2rem auto 0}
-@media (min-width:800px){.foot-grid{grid-template-columns:repeat(3,1fr)}}
-
-/* ============ Sticky Book ============ */
-.sticky{
-  position:fixed;left:0;right:0;bottom:0;z-index:90;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom));
-  background:linear-gradient(to top, rgba(251,239,213,.98) 60%, rgba(251,239,213,0));
-  transition:transform .25s ease, opacity .25s ease;
-}
-.sticky .btn{width:100%;max-width:480px;margin:0 auto;display:flex}
+footer .sticky .btn{width:100%;max-width:480px;margin:0 auto;display:flex}
 .sticky.is-hidden{transform:translateY(110%);opacity:0;pointer-events:none}
 
 /* desktop top bar */
@@ -376,11 +349,7 @@ footer .ph{background:rgba(247,198,217,.18)}
   <span class="sparkle" style="bottom:10%;left:22%;--s:10px;--delay:2s;--c:#fff" aria-hidden="true"></span>
 
   <div class="wrap">
-    <!-- PLACEHOLDER LOGO: replace the .logo div with
-         <img class="logo" src="assets/logo.png" alt="Ice My Pearls" width="320" height="160" fetchpriority="high"> -->
-    <div class="logo" role="img" aria-label="Ice My Pearls logo">
-      <span class="logo__word">Ice My Pearls<span class="logo__gem" aria-hidden="true">💎</span></span>
-    </div>
+    <img class="logo" src="assets/logo.webp" width="617" height="438" alt="Ice My Pearls" fetchpriority="high" decoding="async">
 
     <h1>Get Your Smile Iced 💎</h1>
     <p class="hero__sub">Non-invasive, 100% safe tooth gems (and custom grills) in Las Vegas.</p>
@@ -665,7 +634,7 @@ footer .ph{background:rgba(247,198,217,.18)}
 <!-- ============ 8. FOOTER ============ -->
 <footer>
   <div class="wrap">
-    <span class="logo__word" style="transform:rotate(-3deg)">Ice My Pearls</span>
+    <img src="assets/logo.webp" width="617" height="438" alt="Ice My Pearls" loading="lazy" decoding="async" style="width:220px;margin:0 auto">
     <div class="foot-grid">
       <div>
         <h3>Find us</h3>
